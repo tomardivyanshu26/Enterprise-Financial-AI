@@ -1,0 +1,13 @@
+.env
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+uploads/
+vectorstores/
+backend/uploads/
+backend/vectorstores/
+frontend/dist/
+.DS_Store
